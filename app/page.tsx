@@ -20,7 +20,7 @@ type TranslationStrings = {
 
 const TRANSLATIONS: Record<'ar' | 'en', TranslationStrings> = {
   ar: {
-    nav: ['المجموعة', 'الصناع', 'الأصل', 'حول'],
+    nav: ['المجموعة', 'الصناع', 'الأصل', 'الفلسفة'],
     heroTitle: 'العالم الوحيد.',
     heroSubtitle: 'كل قطعة في WĀHID فريدة. موثقة على السلسلة. ولدت في الإمارات.',
     heroCta: 'استكشف المجموعة',
@@ -61,7 +61,7 @@ const TRANSLATIONS: Record<'ar' | 'en', TranslationStrings> = {
     thankYouSubtitle: 'سنتواصل معك شخصيًا. حتى ذلك الحين — هناك واحد فقط.'
   },
   en: {
-    nav: ['Collection', 'Makers', 'Provenance', 'About'],
+    nav: ['Collection', 'Makers', 'Provenance', 'Philosophy'],
     heroTitle: "The World's Only.",
     heroSubtitle: 'Every item on WĀHID exists once. Proven on-chain. Born in the Emirates.',
     heroCta: 'Enter the Collection',
